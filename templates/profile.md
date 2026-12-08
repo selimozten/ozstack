@@ -18,7 +18,7 @@ State directory: <path>. Worktrees: <path pattern>.
 
 ## Roster
 | role | harness and model | launch line | use for |
-<author, UI author, reviewer, cheap author; the full hc run line for each, flags included>
+<author, UI author, reviewer, cheap author, and orchestrator when a chief runs; the full hc run line for each, flags included>
 
 Launch notes: <dialogs, trust prompts, quota behaviour: only what has bitten>
 
@@ -36,6 +36,9 @@ Launch notes: <dialogs, trust prompts, quota behaviour: only what has bitten>
 
 ## Limits
 Agents at once: <n>. Free disk to keep: <n GB>. Context threshold for handoff: <n>.
+
+## Chief
+<off, or: the alert channel for what cannot wait while the user is away>
 
 ## One-way doors
 <the short list that waits for the user>

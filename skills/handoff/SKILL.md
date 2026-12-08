@@ -19,6 +19,8 @@ Sections, in this order:
 7. **Decisions**: what was decided and which approaches were tried and rejected, one line each with the reason, so they are not tried again.
 8. **Lessons**: only what is not yet in the profile or the kit; then move it there.
 
+Under a chief, an orchestrator opens its handoff with its stream brief (name, scope, state folder, share, the chief's labels), so a fresh session keeps its parent. The chief writes its own in `chief/`: section 2 lists orchestrators instead of children, and section 3 holds one line per goal.
+
 Point to PRs, issues and run folders instead of repeating them. Leave out secrets and personal data. Start children that must survive the restart with the flag `hc --skill` names for outliving their parent.
 
 Done when someone with no memory of this session could name the next three actions from the file.

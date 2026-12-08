@@ -2,7 +2,7 @@
 
 A skill kit for building software with coding agents: how the work is run, how quality is found, and the standards it is held to.
 
-One long-running **orchestrator** session plans, briefs, verifies and decides. Authors and reviewers are **child** agents it starts for one piece of work each. Skills are invoked by name and standards are read by path, so nothing sits in an agent's context by default.
+One long-running **orchestrator** session plans, briefs, verifies and decides. Authors and reviewers are **child** agents it starts for one piece of work each. Above one or more orchestrators, an optional **chief** session holds the user's goals and decides what reaches the user. Skills are invoked by name and standards are read by path, so nothing sits in an agent's context by default.
 
 ## Get started
 
@@ -21,6 +21,7 @@ After that, start an orchestrator session in the workspace with `/orchestrate`.
 | skill | what it does |
 |---|---|
 | `workspace` | sets up, adopts or checks the directory an orchestrator works from |
+| `chief` | the user's one long-running partner above the orchestrators |
 | `orchestrate` | the rules of the orchestrator seat |
 | `issue-loop` | turns a batch of issues into reviewed draft PRs |
 | `pr-loop` | takes open PRs through review to merged |

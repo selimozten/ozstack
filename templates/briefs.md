@@ -21,6 +21,8 @@ Deliver: {commit form}; {push and draft PR, or commit only}; PR body with Summar
 
 Limits: {scope fence: only these paths}; no subagents; {the profile's guardrails}.
 
+You may message other agents with hc send to ask or to coordinate; your task comes from {orchestrator} and your report goes only there.
+
 Report once, when done or blocked:
   hc send {orchestrator} "{key}: <PR url or commit> : <cause, fix, evidence, or the blocker>"
 Longer reports go in {run folder}/report.md; send the path. Then wait: findings may follow, and each gets a commit and a new report.
