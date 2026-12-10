@@ -44,7 +44,7 @@ Templates for briefs, the workspace profile and the workspace scaffold are in `t
 
 ## Install
 
-`./install.sh` links the kit to `~/.ozstack` and each skill into `~/.claude/skills`; `git pull` updates it. The orchestrator skills drive child agents with `hc` (herdr-core); everything else needs no particular tool.
+`./install.sh` links the kit to `~/.ozstack` and each skill into `~/.claude/skills` and `~/.agents/skills`, the cross-tool folder other harnesses read; `git pull` updates it. The orchestrator skills drive child agents with `hc` (herdr-core); everything else needs no particular tool.
 
 ## Credits
 
